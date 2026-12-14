@@ -19,8 +19,12 @@ def muon_thiet_bi(ma_tb, ma_sv, so_ngay):
 
 
 def xem_dang_muon():
-    pass
-
+    dang_muon = 0
+    for tb in thiet_bi:
+        if tb["nguoi_muon"] is not None:
+            dang_muon += 1
+            print(f"Ma: {tb['ma']} | Ten: {tb['ten']} | Nguoi muon: {tb['nguoi_muon']} | So ngay: {tb['so_ngay']}")
+    return dang_muon
 
 def tra_thiet_bi(ma_tb, so_ngay_giu):
     pass
